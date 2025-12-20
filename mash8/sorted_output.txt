@@ -1,0 +1,13 @@
+=== Sorted by first character ===
+aaaaaaaaaaaa
+bbbbbbbbbbbb
+cccccccccccccccc
+ddddd
+eeeeeeee
+
+=== Sorted by length ===
+ddddd
+eeeeeeee
+aaaaaaaaaaaa
+bbbbbbbbbbbb
+cccccccccccccccc
